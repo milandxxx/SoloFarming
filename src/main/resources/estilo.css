@@ -1,0 +1,69 @@
+/* Tema oscuro del Sistema: azul electrico sobre fondo casi negro. */
+
+.raiz {
+    -fx-background-color: #0b0f1a;
+}
+
+.label {
+    -fx-text-fill: #e6ecf5;
+}
+
+.titulo-grande {
+    -fx-font-size: 52px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4fc3ff;
+}
+
+.titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4fc3ff;
+}
+
+.subtitulo {
+    -fx-text-fill: #8a97ad;
+    -fx-font-size: 13px;
+}
+
+.panel {
+    -fx-background-color: #141b2d;
+    -fx-background-radius: 8;
+    -fx-border-color: #22304d;
+    -fx-border-radius: 8;
+    -fx-padding: 12;
+}
+
+.boton {
+    -fx-background-color: #1f3a66;
+    -fx-text-fill: #e6ecf5;
+    -fx-font-size: 14px;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.boton:hover {
+    -fx-background-color: #2a4f86;
+}
+
+.boton:disabled {
+    -fx-opacity: 0.4;
+}
+
+.progress-bar > .bar {
+    -fx-accent: #4fc3ff;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #1c2740;
+}
+
+.text-area {
+    -fx-control-inner-background: #0e1424;
+    -fx-text-fill: #d6deeb;
+    -fx-background-color: #0e1424;
+}
+
+.text-area .content {
+    -fx-background-color: #0e1424;
+}
