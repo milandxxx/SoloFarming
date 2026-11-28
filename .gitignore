@@ -1,6 +1,9 @@
-target/
-*.class
+.gradle/
+build/
+run/
+out/
 .idea/
 .vscode/
 *.iml
+*.class
 .DS_Store
